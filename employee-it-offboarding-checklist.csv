@@ -1,0 +1,13 @@
+leaver_id,leaver_role,category,task,owner,due_date,completed_date,status,priority,note
+LVR-001,Sample: Accounts Officer,Accounts,Disable email account,IT Support,2026-12-10,2026-12-10,Done,High,Sample: disabled on the last day.
+LVR-001,Sample: Accounts Officer,Accounts,Remove from ERP user list,IT Support,2026-12-11,,Pending,High,Sample: ERP removal waits for manager sign-off.
+LVR-001,Sample: Accounts Officer,Devices,Collect laptop (sample tag AST-001),IT Support,2026-12-10,2026-12-10,Done,High,Sample: laptop returned and checked back in.
+LVR-001,Sample: Accounts Officer,Devices,Collect office keys and badge,Admin,2026-12-10,,Pending,Medium,Sample: keys not yet handed in.
+LVR-001,Sample: Accounts Officer,Access,Rotate shared Wi-Fi password,Network Admin,2026-12-12,,Pending,High,Sample: leaver knew the shared Wi-Fi password.
+LVR-001,Sample: Accounts Officer,Access,Revoke VPN access,Network Admin,2026-12-10,2026-12-10,Done,High,Sample: VPN login tested and fails.
+LVR-001,Sample: Accounts Officer,Handover,Hand over open files to named colleague,Team Lead,2026-12-09,2026-12-09,Done,Medium,Sample: files moved to the shared folder.
+LVR-001,Sample: Accounts Officer,Handover,Confirm handover with manager,Team Lead,2026-12-11,,Pending,Medium,Sample: manager sign-off still open.
+LVR-002,Sample: Field Officer,Accounts,Disable email account,IT Support,2026-12-15,,Pending,High,Sample: last day is 2026-12-15.
+LVR-002,Sample: Field Officer,Devices,Collect mobile phone (sample tag AST-002),IT Support,2026-12-15,,Pending,High,Sample: phone to be collected on the last day.
+LVR-002,Sample: Field Officer,Access,Remove from field-team mailing list,IT Support,2026-12-16,,Pending,Medium,Sample: mailing list removal after the last day.
+LVR-002,Sample: Field Officer,Handover,Hand over pending field visits to named colleague,Team Lead,2026-12-14,,Pending,Medium,Sample: handover planned for the day before the last day.
